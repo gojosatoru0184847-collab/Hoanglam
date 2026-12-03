@@ -1,6 +1,6 @@
 # Hoàng Lâm Hub v21
 
-Hub hỗ trợ **Blox Fruits (Update 30 · Lv.3000)** & **King Legacy (Update 11 · Lv.5450)** — Auto Detect PlaceId, Redz Glass UI & Redz CPU Saver cho Mobile/PC.
+Hub hỗ trợ **Blox Fruits (Update 30–31 · Lv.3000)** & **King Legacy (Update 11 · Lv.5450)** — Auto Detect PlaceId, Redz Glass UI & Redz CPU Saver cho Mobile/PC.
 
 ## Universal Loader (Khuyên dùng)
 
@@ -19,7 +19,7 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/gojosatoru0184847-col
 
 ---
 
-## Direct Loadstrings — Blox Fruits (Update 30.1)
+## Direct Loadstrings — Blox Fruits (Update 30–31)
 
 - **Blox Fruits Full Hub:**
 ```lua
