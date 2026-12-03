@@ -1,12 +1,15 @@
 # Hoàng Lâm Hub v21
 
-Hub đa game với **Universal Loader (1 dòng)** — tự nhận diện game (`PlaceId` / `GameId`) và nạp đúng bản OBF tách riêng kèm **Redz Glass UI** & **Redz CPU Saver** cho Mobile/PC:
+Hub đa game với **Universal Loader (1 dòng)** — tự nhận diện game (`PlaceId` / `GameId`) và nạp đúng bản OBF tách riêng kèm **Redz Glass UI**, **ErrorPrompt Auto-Rejoin** & **Redz CPU Saver** cho Mobile/PC (hỗ trợ **9 games**):
 - **Blox Fruits** (`Update 30–31 · Lv.3000`)
 - **King Legacy** (`Update 11 · Lv.5450`)
-- **Fisch** (`PlaceId 16732694052`)
-- **Grow a Garden** (`PlaceId 126884695634066`)
-- **Meme Sea** (`PlaceId 10260193230`)
-- **Arise Crossover** (`PlaceId 87039211657390`)
+- **Fisch** (`Sea 1 + Sea 2 Cursed Sea · PlaceIds 16732694052 / 72907489978215`)
+- **Grow a Garden** (`Traveling Merchant + Cooking Pot + Seeds/Gears/Pets · PlaceId 126884695634066`)
+- **Meme Sea** (`9 Đảo + 12 Boss + Haki/RandomFruit/Store · PlaceId 10260193230`)
+- **Arise Crossover** (`10 Thế Giới + Infernal Castle + BringMobs/RankUp · PlaceId 87039211657390`)
+- **Dead Rails** (`Auto Bonds + Fuel Train + Bring Loot + KillAura/Hitbox + ESP · PlaceIds 116495829188952 / 70876832253163`)
+- **99 Nights in the Forest** (`Auto Feed Campfire + Bring Wood/Scrap/Food + Open Chests + Cultist KillAura + Rescue Kids ESP · PlaceIds 79546208627805 / 126509999114328`)
+- **Blue Lock: Rivals** (`Ball Chase/Auto Dribble + Auto Goal Aim + Defense + Inf Stamina Sprint + Codes · PlaceId 18668065416`)
 
 ## Universal Loader (Khuyên dùng — 1 Link cho Mọi Game)
 
@@ -69,9 +72,9 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/gojosatoru0184847-col
 
 ---
 
-## Direct Loadstrings — Multi-Game Editions
+## Direct Loadstrings — Multi-Game Editions (7 Games)
 
-- **Fisch:**
+- **Fisch (Sea 1 & Sea 2 Cursed Sea):**
 ```lua
 loadstring(game:HttpGet("https://raw.githubusercontent.com/gojosatoru0184847-collab/Hoanglam/main/fisch_obf.lua"))()
 ```
@@ -89,4 +92,19 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/gojosatoru0184847-col
 - **Arise Crossover:**
 ```lua
 loadstring(game:HttpGet("https://raw.githubusercontent.com/gojosatoru0184847-collab/Hoanglam/main/arise_crossover_obf.lua"))()
+```
+
+- **Dead Rails:**
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/gojosatoru0184847-collab/Hoanglam/main/dead_rails_obf.lua"))()
+```
+
+- **99 Nights in the Forest:**
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/gojosatoru0184847-collab/Hoanglam/main/nights_99_obf.lua"))()
+```
+
+- **Blue Lock: Rivals:**
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/gojosatoru0184847-collab/Hoanglam/main/blue_lock_rivals_obf.lua"))()
 ```
