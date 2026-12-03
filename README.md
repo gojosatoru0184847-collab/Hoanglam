@@ -1,16 +1,20 @@
 # Hoàng Lâm Hub v21
 
-Hub hỗ trợ **Blox Fruits (Update 30–31 · Lv.3000)** & **King Legacy (Update 11 · Lv.5450)** — Auto Detect PlaceId, Redz Glass UI & Redz CPU Saver cho Mobile/PC.
+Hub đa game với **Universal Loader (1 dòng)** — tự nhận diện game (`PlaceId` / `GameId`) và nạp đúng bản OBF tách riêng kèm **Redz Glass UI** & **Redz CPU Saver** cho Mobile/PC:
+- **Blox Fruits** (`Update 30–31 · Lv.3000`)
+- **King Legacy** (`Update 11 · Lv.5450`)
+- **Fisch** (`PlaceId 16732694052`)
+- **Grow a Garden** (`PlaceId 126884695634066`)
+- **Meme Sea** (`PlaceId 10260193230`)
+- **Arise Crossover** (`PlaceId 87039211657390`)
 
-## Universal Loader (Khuyên dùng)
-
-Tự động nhận diện game (`Blox Fruits` hoặc `King Legacy`):
+## Universal Loader (Khuyên dùng — 1 Link cho Mọi Game)
 
 ```lua
 loadstring(game:HttpGet("https://raw.githubusercontent.com/gojosatoru0184847-collab/Hoanglam/main/loader_obf.lua"))()
 ```
 
-### Universal Loader — Ép chạy Kaitun Mode
+### Universal Loader — Ép chạy Kaitun Mode (Blox Fruits / King Legacy)
 
 ```lua
 getgenv().HL_KAITUN = true
@@ -61,4 +65,28 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/gojosatoru0184847-col
 - **King Legacy Kaitun:**
 ```lua
 loadstring(game:HttpGet("https://raw.githubusercontent.com/gojosatoru0184847-collab/Hoanglam/main/king_legacy_kaitun_obf.lua"))()
+```
+
+---
+
+## Direct Loadstrings — Multi-Game Editions
+
+- **Fisch:**
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/gojosatoru0184847-collab/Hoanglam/main/fisch_obf.lua"))()
+```
+
+- **Grow a Garden:**
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/gojosatoru0184847-collab/Hoanglam/main/grow_a_garden_obf.lua"))()
+```
+
+- **Meme Sea:**
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/gojosatoru0184847-collab/Hoanglam/main/meme_sea_obf.lua"))()
+```
+
+- **Arise Crossover:**
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/gojosatoru0184847-collab/Hoanglam/main/arise_crossover_obf.lua"))()
 ```
