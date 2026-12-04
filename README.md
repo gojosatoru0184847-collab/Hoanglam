@@ -124,3 +124,11 @@ Hoặc ép chạy qua Universal Loader:
 getgenv().HL_FIXLAG = true
 loadstring(game:HttpGet("https://raw.githubusercontent.com/gojosatoru0184847-collab/Hoanglam/main/loader_obf.lua"))()
 ```
+
+## Fix Lag Siêu Nhẹ + Smart Camera Aim v2 (Standalone)
+
+Bản riêng siêu gọn + nâng cấp thông minh (SmoothPlastic + No Shadow/Particle/Grass/Fog + Auto Clean RAM + Nút Aim Bật/Tắt hỗ trợ chọn Head/Body, Team Check, Wall Check, Skip ForceField, Smoothness & Range):
+
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/gojosatoru0184847-collab/Hoanglam/main/fix_lag_aim_obf.lua"))()
+```
