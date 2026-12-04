@@ -108,3 +108,19 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/gojosatoru0184847-col
 ```lua
 loadstring(game:HttpGet("https://raw.githubusercontent.com/gojosatoru0184847-collab/Hoanglam/main/blue_lock_rivals_obf.lua"))()
 ```
+
+---
+
+## Standalone Universal Fix Lag Pro (Mọi Game Roblox)
+
+Chạy độc lập trên **mọi game Roblox** (Preset `Off / PVP / Farm / AFK`, Live `FPS / Ping / RAM` HUD, tắt Shadows/PostFX/Particles/Beams/SmoothPlastic/HidePlayers/Render3DOff + khôi phục đồ họa gốc):
+
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/gojosatoru0184847-collab/Hoanglam/main/fix_lag_obf.lua"))()
+```
+
+Hoặc ép chạy qua Universal Loader:
+```lua
+getgenv().HL_FIXLAG = true
+loadstring(game:HttpGet("https://raw.githubusercontent.com/gojosatoru0184847-collab/Hoanglam/main/loader_obf.lua"))()
+```
