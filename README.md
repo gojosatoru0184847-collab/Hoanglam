@@ -113,7 +113,7 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/gojosatoru0184847-col
 
 ## Standalone Universal Fix Lag Pro (Mọi Game Roblox)
 
-Chạy độc lập trên **mọi game Roblox** (Preset `Off / PVP / Farm / AFK`, Live `FPS / Ping / RAM` HUD, tắt Shadows/PostFX/Particles/Beams/SmoothPlastic/HidePlayers/Render3DOff + khôi phục đồ họa gốc):
+Chạy độc lập trên **mọi game Roblox** (Preset `Off / PVP (Nhe) / Farm (Manh) / Potato (Sieu) / AFK (Sieu)`, Potato Mesh & Ẩn Quần Áo + Tắt Âm Thanh Nền, Giới hạn FPS `30/60/120/240/0 = Max Unlock`, Live `FPS / Ping / RAM` HUD, Render3DOff + khôi phục đồ họa gốc):
 
 ```lua
 loadstring(game:HttpGet("https://raw.githubusercontent.com/gojosatoru0184847-collab/Hoanglam/main/fix_lag_obf.lua"))()
@@ -125,9 +125,11 @@ getgenv().HL_FIXLAG = true
 loadstring(game:HttpGet("https://raw.githubusercontent.com/gojosatoru0184847-collab/Hoanglam/main/loader_obf.lua"))()
 ```
 
-## Fix Lag Siêu Nhẹ + Smart Camera Aim v2 (Standalone)
+## Fix Lag Potato + Smart Camera Aim v3 (Standalone)
 
-Bản riêng siêu gọn + nâng cấp thông minh (SmoothPlastic + No Shadow/Particle/Grass/Fog + Auto Clean RAM + Nút Aim Bật/Tắt hỗ trợ chọn Head/Body, Team Check, Wall Check, Skip ForceField, Smoothness & Range):
+Bản riêng nâng cấp toàn diện:
+- **Fix Lag Potato Mode:** SmoothPlastic, No Shadow/Particle/Fog/Clouds/Mesh Texture/Clothing/Sound, FPS Cap (`30/60/120/240/Max`), Auto GC, Mini FPS/Ping HUD, Khôi phục đồ họa gốc & Tự lưu cấu hình JSON.
+- **Smart Aimbot v3 (Chống Loạn PvP 4-5 Người):** Sticky Target Lock khóa cứng 1 mục tiêu + nút `🔄 Đổi` / phím `G`, Vòng FOV Circle + ưu tiên (`FOV / Gần / Máu Thấp`), Velocity+Ping Prediction, khóa cả **Player / Quái & Boss / Tất Cả**, Target ESP + Billboard HP/m, hỗ trợ giữ phím PC (`Q / E / RMB`) & nút Aim phụ nổi Mobile:
 
 ```lua
 loadstring(game:HttpGet("https://raw.githubusercontent.com/gojosatoru0184847-collab/Hoanglam/main/fix_lag_aim_obf.lua"))()
