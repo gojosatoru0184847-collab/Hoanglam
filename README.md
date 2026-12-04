@@ -4,7 +4,7 @@ Hub đa game với **Universal Loader (1 dòng)** — tự nhận diện game (`
 - **Blox Fruits** (`Update 30–31 · Lv.3000`)
 - **King Legacy** (`Update 11 · Lv.5450`)
 - **Fisch** (`Sea 1 + Sea 2 Cursed Sea · PlaceIds 16732694052 / 72907489978215`)
-- **Grow a Garden** (`Traveling Merchant + Cooking Pot + Seeds/Gears/Pets · PlaceId 126884695634066`)
+- **Grow a Garden 1 & 2** (`GAG 1: 126884695634066` & `GAG 2: 97598239454123` · Traveling Merchant, Cooking Pot, `Plots/Crops`, `NightStealGuard`, GAG 2 Codes)
 - **Meme Sea** (`9 Đảo + 12 Boss + Haki/RandomFruit/Store · PlaceId 10260193230`)
 - **Arise Crossover** (`10 Thế Giới + Infernal Castle + BringMobs/RankUp · PlaceId 87039211657390`)
 - **Dead Rails** (`Auto Bonds + Fuel Train + Bring Loot + KillAura/Hitbox + ESP · PlaceIds 116495829188952 / 70876832253163`)
@@ -79,7 +79,7 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/gojosatoru0184847-col
 loadstring(game:HttpGet("https://raw.githubusercontent.com/gojosatoru0184847-collab/Hoanglam/main/fisch_obf.lua"))()
 ```
 
-- **Grow a Garden:**
+- **Grow a Garden 1 & 2 (`126884695634066` / `97598239454123`):**
 ```lua
 loadstring(game:HttpGet("https://raw.githubusercontent.com/gojosatoru0184847-collab/Hoanglam/main/grow_a_garden_obf.lua"))()
 ```
