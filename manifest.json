@@ -45,9 +45,9 @@
       "size_prev": 156613
     },
     "hoanglam_obf.lua": {
-      "sha256": "beb3d6e47ec1c273e4e9624d99c16a7f309f0848ed8b478db7d53aa54c293867",
+      "sha256": "51fae1ab2e2256ac68951dcff3baa03609841fc37ea9fe540c076b133d8dcfdc",
       "sha256_prev": "0a60d1ff06f743ef4213e14bd2b3eba32bbfee515280a4d890b60c788cab4b57",
-      "size": 1539359,
+      "size": 1538663,
       "size_prev": 1403850
     },
     "kaitun_editions/kaitun_boss_obf.lua": {
@@ -139,21 +139,21 @@
       "size_prev": 822114
     },
     "king_legacy_kaitun_obf.lua": {
-      "sha256": "88ebe2e823d2a9c5ffc2e14761e7d06100c0f3d76f391a3f477c3b5be4f3a59c",
+      "sha256": "5d430f354e200b68986cee150d947c84fc32d3ab3a446b41acb22421f552e9b0",
       "sha256_prev": "0b28f221a0a58d14d92b12189f3ec0621de6aceda5684eeb8aac71e05344bb7d",
-      "size": 659365,
+      "size": 656560,
       "size_prev": 453467
     },
     "king_legacy_obf.lua": {
-      "sha256": "67e02cb2e0035ddbbd6fedd8032a4e93499764e974b86525fe95382d1870b611",
+      "sha256": "d49424e89373c5c411992decc03dce327169c761e638d368b9da086bb3abf7b5",
       "sha256_prev": "67f6bbff7f5e8aa51baae31cd133b39e69417e551f800921a517997fb7f9f040",
-      "size": 665504,
+      "size": 666184,
       "size_prev": 447714
     },
     "loader_obf.lua": {
-      "sha256": "58ba873987ebf3a42fecee06a209caaa24367d4150f2c6f3d4ff1a245e583523",
+      "sha256": "bfd4d9ca49ad54809e0e5bbb2929be4ff436924b2dc48a764dc3be331f58026a",
       "sha256_prev": "c43585dab543434ac451dc103faa70b7388fba7fc21e278369775897b8a49983",
-      "size": 37057,
+      "size": 37077,
       "size_prev": 19493
     },
     "meme_sea_obf.lua": {
@@ -173,7 +173,7 @@
       "size": 23930
     }
   },
-  "generated": "2026-12-09T18:17:52Z",
+  "generated": "2026-12-09T18:49:32Z",
   "mirrors": [
     {
       "base": "https://raw.githubusercontent.com/gojosatoru0184847-collab/Hoanglam/main/",
