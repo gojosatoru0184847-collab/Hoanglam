@@ -1,15 +1,15 @@
 {
   "files": {
     "arise_crossover_obf.lua": {
-      "sha256": "f3500146f7de6d7551fa2d22087ab781c329114ecd8a6642bc9cb17c16481567",
+      "sha256": "bdc6d7534c8d6441ee46019bd6565de4aa33bebb3898946d1b2c59d5a1888ad8",
       "sha256_prev": "1e5a62de712bbd5ed606c9593e636c7aa8e6f69d7fef14e8a0c19ca04eddf5ef",
-      "size": 351881,
+      "size": 361610,
       "size_prev": 141752
     },
     "blue_lock_rivals_obf.lua": {
-      "sha256": "c694c7bce194981d2e880c860b775f9dd5cce1aaf23957bfd680a00dcfe6b810",
+      "sha256": "9fac53bf166e023441ce613ea7f7d0ab0f9244244d9ba002d04c74f361d57316",
       "sha256_prev": "6346db51a5a780520b45f41a97971693e890a1bd5cbbb4c6f48c044e3ad3f413",
-      "size": 346983,
+      "size": 356551,
       "size_prev": 136735
     },
     "bounty_obf.lua": {
@@ -17,15 +17,15 @@
       "size": 27313
     },
     "dead_rails_obf.lua": {
-      "sha256": "0e36a5e3484bd8058de26d28b7230db9adbdc2fffb3134a1d4a428ae422791f0",
+      "sha256": "e4df1fe59e6b42039d7de0eea39bfe1d55b8d3f4061cb0934900bd1cdb2414cf",
       "sha256_prev": "2c4f4be2c0843e1dec370217adf0cd07af6617c3bb26bb3d2eca28fdb8aca44f",
-      "size": 358302,
+      "size": 367280,
       "size_prev": 147234
     },
     "fisch_obf.lua": {
-      "sha256": "ebce0fc4d584bb9d753828232e79e2e7fbd0de782d2814e6bc7840c643d43ac5",
+      "sha256": "068c0d08d45c7e8bf86ac11122f0c1b0961ac0ea9197c5ae54be4ed439557351",
       "sha256_prev": "98642c2f77e1b81267d76498cc4b167c26ab2c39bac06da5821e77632582871e",
-      "size": 365582,
+      "size": 371842,
       "size_prev": 153948
     },
     "fix_lag_aim_obf.lua": {
@@ -33,99 +33,99 @@
       "size": 56790
     },
     "fix_lag_obf.lua": {
-      "sha256": "24513939c7cd99df918b6acf602e05059a0e3c76a0a56541c0271b54bc2ae79d",
+      "sha256": "8937adcff29e980fa0f9bc40a136d59d318454862042ec533430f46ac6a636cd",
       "sha256_prev": "802274a1a26c603cf52f3cc9ea1fc9defbdb2e3e64d7779e032a3872a5190c2c",
-      "size": 365267,
+      "size": 376474,
       "size_prev": 154464
     },
     "grow_a_garden_obf.lua": {
-      "sha256": "6ac146c71763cc26d7280c415a8733e966e804fa2f80e67f11f23eae0f2cd5ea",
+      "sha256": "ffda544fefb010b28c141f47e639df08b6218b7a791c7296a4742df06d0c004a",
       "sha256_prev": "002f791dd083ed0353b80bba45af2d1bc0c1b2673a72263e747fd9a687fdc1d9",
-      "size": 368701,
+      "size": 376191,
       "size_prev": 156613
     },
     "hoanglam_obf.lua": {
-      "sha256": "5d207c4d98b6f261448b9c94fd6f4414f0f68c3ca6fefe8096537a995346d793",
+      "sha256": "4ef8aa4278b7367cfb33f7bc921d66acda0dd14ca2567688e8d2019616e93056",
       "sha256_prev": "0a60d1ff06f743ef4213e14bd2b3eba32bbfee515280a4d890b60c788cab4b57",
-      "size": 1538699,
+      "size": 1544916,
       "size_prev": 1403850
     },
     "kaitun_editions/kaitun_boss_obf.lua": {
-      "sha256": "94ba60d9adac0b83e19a4a679b5c9210c2d318374ff15f2239bbf1111d6edd34",
+      "sha256": "61c5849639f2a9a4f5b567d5bf04c85818dca09a600b9989cbd935ee3e026ef8",
       "sha256_prev": "2bec6d5b8c9dde4ac94034b747679ee8dbb2ccc9d19532e8cbfce09baf6458b7",
-      "size": 400919,
+      "size": 400784,
       "size_prev": 399974
     },
     "kaitun_editions/kaitun_bounty_obf.lua": {
-      "sha256": "093814f0053c33e557a24d1a26772d24dc2968cc001e2ea106c87a9e9867332f",
+      "sha256": "68ce94e8cb528fb7c6217d00c4d02b1988969afb396fcbd2f8f8e0182b8b1cf1",
       "sha256_prev": "a75451497f01e20d9ef3cd597e582370f7628460552256586cf13f4ab92e9b80",
-      "size": 375430,
+      "size": 375699,
       "size_prev": 374235
     },
     "kaitun_editions/kaitun_chest_obf.lua": {
-      "sha256": "53cb73b891d4dc221138eadad57e618387c1cb8e3d6bc367d29c9031c9c5e17f",
+      "sha256": "590d8ce58cde4fab46f4739921ef7f979c18d8c2c57ff3273ec1310d2f50920e",
       "sha256_prev": "018a8d17eba2062d8810e92724fbebba6fe3b1e1fba18c062c4b15b660f0a3aa",
-      "size": 343545,
+      "size": 343438,
       "size_prev": 341905
     },
     "kaitun_editions/kaitun_dojo_obf.lua": {
-      "sha256": "fdd5a73cfda9f7c02c928233a10772f2aa050034e6789bcf8d651c54ddd275a2",
+      "sha256": "2cbc84bc01f7efb155d25de32ae689c264f05b3d8a773395e46dd918885f4751",
       "sha256_prev": "3ba6310a7c411e6e2fa8624d6e70c0212f79664ac17bebcf7394b0bc7b6f6421",
-      "size": 587582,
+      "size": 587489,
       "size_prev": 585434
     },
     "kaitun_editions/kaitun_dungeon_obf.lua": {
-      "sha256": "d3fafd72d3ae87273b735ca453055b1385e048d601df66526e50544c0c9c8c4a",
+      "sha256": "8246e77315d160d7d642da2e14a91ef5130a5c192992df0bd9dcc28d053eb0f5",
       "sha256_prev": "c704223b96bf4ef45a505bd381bdf18b3431ce4476626f8c9408d690a1051edb",
-      "size": 408314,
+      "size": 408546,
       "size_prev": 407276
     },
     "kaitun_editions/kaitun_fish_obf.lua": {
-      "sha256": "aa9d7c998556ea3ac30aa7712445cb07befc8728c9b607c5986caa5ef781832a",
+      "sha256": "45f781c6d30a298bb2ae8eec488b70264177ca98b475923d99462a1b51e52e55",
       "sha256_prev": "d4cbc4813f7ac7cf69fc30f9ac08a5e0ce710adc0c07abbdaefa7fa3167573a8",
-      "size": 327553,
+      "size": 327484,
       "size_prev": 324052
     },
     "kaitun_editions/kaitun_fruit_obf.lua": {
-      "sha256": "b1d0866d3a4250e906a5c7558960c129bdd166f8962a388f23ec9672c077351d",
+      "sha256": "a311255387efbf9766d6a5d5111a32acc2b98db4541e0f69aa8cc3483c87e75d",
       "sha256_prev": "bdb30c6c87208b276f47896195113a90041504c9ad4bc1c5516b73e7ee775618",
-      "size": 356284,
+      "size": 356207,
       "size_prev": 354638
     },
     "kaitun_editions/kaitun_level_obf.lua": {
-      "sha256": "6d805530b7fb9d8588be4d9ba0f2a2d87b5e74aabdcfd3e4a0efdf3c74f69430",
+      "sha256": "e45e6125d2778488dd207df7ab965746033c3b57e762044c459b6b280e87201a",
       "sha256_prev": "498eb2fe5624641776d886a963d89a653665d0ce05315c5a0514c4c5c6f60a48",
-      "size": 701624,
+      "size": 702476,
       "size_prev": 699738
     },
     "kaitun_editions/kaitun_leviathan_obf.lua": {
-      "sha256": "e852971cba8f74b0dee7f467ff9716ac34cfe8d4c9fdb7d6faae0aa9006cfbcc",
+      "sha256": "cbf76991446babaec851b7d3d76d35380353894e1ebfd3a083557ec29d9349c3",
       "sha256_prev": "b9294e51c5b144073567aeae491a1757431d607752b9dbfaa18ded68814e0d63",
-      "size": 414009,
+      "size": 414048,
       "size_prev": 412511
     },
     "kaitun_editions/kaitun_mastery_obf.lua": {
-      "sha256": "e8d77f4c754336d476a006fd31e69f3bffe2bdf907e9b3d68adf55475d5b0f71",
+      "sha256": "e9e918b45c97ec28cde198d640bd7b7a73743d9a3a6282a2c2de41ff86e993db",
       "sha256_prev": "67b89f4f7abe656ddf62243ecaad44918f942b1e6551d98fa4b3941763de967f",
-      "size": 390032,
+      "size": 389958,
       "size_prev": 388978
     },
     "kaitun_editions/kaitun_raid_obf.lua": {
-      "sha256": "674b9476ddc8d2b6e7e1a321c7b02be7175b7b5528a72bc8f88dcedd4873b71e",
+      "sha256": "ca761169e8af0cd722aee86a7de3748126346934483b909cdef9f6448185b451",
       "sha256_prev": "94fc0c85133a0768fdf620c846b080c6f03763cd12361812d9175eba57d610cc",
-      "size": 338250,
+      "size": 338437,
       "size_prev": 337639
     },
     "kaitun_editions/kaitun_sea_obf.lua": {
-      "sha256": "77c365532d44accf10ced0b16acbcfe5ac2b4d2233109a2d9bc865c698875edc",
+      "sha256": "eb5b5d7a3ad8e8ba3364529d7f8a42af5a4cd8f920ffb8c049aedbd3e687b637",
       "sha256_prev": "7b43ab5e50bd23a68411e7644a61c2e3645baf768735675bc99ad8eb1526fdfd",
-      "size": 384094,
+      "size": 384039,
       "size_prev": 382637
     },
     "kaitun_editions/kaitun_v4_obf.lua": {
-      "sha256": "205cc18997e7687ac8a64ac061b784eedf0cf6b96050001d393e93931b6c6c7c",
+      "sha256": "b34722d846502ff223c472d63efa0f50f544247ba8a486c7d7ffb5a11f04977d",
       "sha256_prev": "d201ca9aad02a20f0acf8af0a7b460bd9d2d58cdba776f9e708a3f797324e708",
-      "size": 574896,
+      "size": 575010,
       "size_prev": 572900
     },
     "kaitun_obf.lua": {
@@ -133,21 +133,21 @@
       "size": 56944
     },
     "kaitun_standalone_obf.lua": {
-      "sha256": "3e694635191a4add02e4632206d762fcbca27e0b4abd5770a92bda30ab7dfb8f",
+      "sha256": "06f97d095c324f8c962a5f1d7fbc7faf6834c12344180a9aedf61f80e3403272",
       "sha256_prev": "dc97ecc005defac3c6f84eecda04ba8184434a9721b900e37bd35c98afb024b7",
-      "size": 827947,
+      "size": 827416,
       "size_prev": 822114
     },
     "king_legacy_kaitun_obf.lua": {
-      "sha256": "2b2e6d32c355525c9090ad5d4f56e4d3aad30394b781331374f32b0b1ecbda9c",
+      "sha256": "af36806430f97dd88b84f3b59e4ab37ccb86818d05ee85354d45338c615cc86c",
       "sha256_prev": "0b28f221a0a58d14d92b12189f3ec0621de6aceda5684eeb8aac71e05344bb7d",
-      "size": 666314,
+      "size": 664453,
       "size_prev": 453467
     },
     "king_legacy_obf.lua": {
-      "sha256": "3c5e26af446cbc44f84196c3941479d95d699e1cccb4adb92d5f8f7777aa6669",
+      "sha256": "f0083aa8783a3c898b2dc9519eaacc29fe22ee1ecc7af69cd2f2f4e11f2f392c",
       "sha256_prev": "67f6bbff7f5e8aa51baae31cd133b39e69417e551f800921a517997fb7f9f040",
-      "size": 662358,
+      "size": 671042,
       "size_prev": 447714
     },
     "loader_obf.lua": {
@@ -157,15 +157,15 @@
       "size_prev": 19493
     },
     "meme_sea_obf.lua": {
-      "sha256": "c1c13386d356c2f47178001971760122ac91e959118edcc6b946953e6f0ee636",
+      "sha256": "8fb1d2da2caba21b55a4c1619ed6beeca001a851dda50d0642a9e53df6afecc2",
       "sha256_prev": "12533b1b73bc7ace029c2f96bfe204b49bf0e9308ef3820171f9170a71f1f08f",
-      "size": 357070,
+      "size": 367051,
       "size_prev": 146715
     },
     "nights_99_obf.lua": {
-      "sha256": "6a4cbfda6c94218d9c2090d1c62c167f836600679b96a945dde64161c60476e8",
+      "sha256": "bcdf8594798450054314538f334186b7da5a11dd0f9fb384ea6502c684c47eb2",
       "sha256_prev": "8062ecd0b34fd6feba663106b8248142f3be1a0565c6a8a3c71ccf6584cafa0d",
-      "size": 360756,
+      "size": 367979,
       "size_prev": 148776
     },
     "raid_obf.lua": {
@@ -173,7 +173,7 @@
       "size": 23930
     }
   },
-  "generated": "2026-12-09T19:55:54Z",
+  "generated": "2026-12-09T20:12:51Z",
   "mirrors": [
     {
       "base": "https://raw.githubusercontent.com/gojosatoru0184847-collab/Hoanglam/main/",
