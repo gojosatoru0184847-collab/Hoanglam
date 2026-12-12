@@ -205,3 +205,17 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/gojosatoru0184847-col
 - Raw GitHub chậm thì thay `https://raw.githubusercontent.com/gojosatoru0184847-collab/Hoanglam/main` bằng `https://cdn.jsdelivr.net/gh/gojosatoru0184847-collab/Hoanglam@main`.
 - Loader chỉ tải payload khi khớp manifest (kích thước + SHA-256) và xác thực phiên ở Worker; sai/thiếu thì dừng (fail-closed).
 - Bypass/mã hóa OBF chỉ để làm khó đọc tĩnh; các lệnh trên là cách chạy chính thức của repo này.
+
+## Bản sạch HL TEAM (source, không obf)
+
+Thêm 2026-12-13 — chạy loader trước, chọn game, mỗi game nạp menu riêng:
+
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/gojosatoru0184847-collab/Hoanglam/main/HL_TEAM_LOADER.lua"))()
+```
+
+- `HL_TEAM_BLOX_FRUITS_ULTIMATE.lua` — Blox Fruits hub 53 tab (v4.6.0)
+- `HL_TEAM_GROW_A_GARDEN_HUB.lua` — Grow a Garden hub 14 tab (v1.2.0)
+- `HL_TEAM_GROW_A_GARDEN_2_HUB.lua` — Grow a Garden 2 hub 14 tab (v1.0.0)
+- `HL_TEAM_LOADER.lua` — Game Picker có intro; các game khác tải bản obf tương ứng trong repo này
+- Key: tab KEYS xác thực qua Liminal server (`/api/verify`), không chứa secret trong source
