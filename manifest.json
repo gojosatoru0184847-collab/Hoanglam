@@ -45,87 +45,87 @@
       "size_prev": 156613
     },
     "hoanglam_obf.lua": {
-      "sha256": "1998a361dd40acd4ce0b981ab3aeda3c7ad063afc017bc308ee944ef93a619f4",
+      "sha256": "983a6ae3d4b3636a776149b653de033f197f4d2c99ff478d42e3a02b5dfaf9b7",
       "sha256_prev": "0a60d1ff06f743ef4213e14bd2b3eba32bbfee515280a4d890b60c788cab4b57",
-      "size": 1561768,
+      "size": 1561917,
       "size_prev": 1403850
     },
     "kaitun_editions/kaitun_boss_obf.lua": {
-      "sha256": "618456f68d90a7422160720648bf243f1cbd4ad68826c312a467bc0a5142e212",
+      "sha256": "2eb90845721340e0ddafc494ae1ebb3cf38c97a805ce8c36158dc98eb6bf4320",
       "sha256_prev": "2bec6d5b8c9dde4ac94034b747679ee8dbb2ccc9d19532e8cbfce09baf6458b7",
-      "size": 402693,
+      "size": 402701,
       "size_prev": 399974
     },
     "kaitun_editions/kaitun_bounty_obf.lua": {
-      "sha256": "411d22b99e891692e93f35f5dc6a5ef77a375a22a6ab7a90bb700a5d3650f085",
+      "sha256": "f2bd0f45870f7ab318c69d256d27d21f6118fba31a7b32bc724fe91cc4826374",
       "sha256_prev": "a75451497f01e20d9ef3cd597e582370f7628460552256586cf13f4ab92e9b80",
-      "size": 377283,
+      "size": 377254,
       "size_prev": 374235
     },
     "kaitun_editions/kaitun_chest_obf.lua": {
-      "sha256": "e8071026d1113e21819ba28daa1f9515e3cfef9442410bb849c91272271dc1fe",
+      "sha256": "c9cde6204a9c2be6ebf793f08a39e6d0416ef1c1ca2365f30ce0947ed2b6a6c4",
       "sha256_prev": "018a8d17eba2062d8810e92724fbebba6fe3b1e1fba18c062c4b15b660f0a3aa",
-      "size": 345254,
+      "size": 345062,
       "size_prev": 341905
     },
     "kaitun_editions/kaitun_dojo_obf.lua": {
-      "sha256": "295c28a892ed70cd6e32ac22474170c38e5a410bee8060f0309a65080ea70a44",
+      "sha256": "5b8fa91cbff5bb61a6f5b26f16f346eaedf3b4958ae0b61ef9e062680c8812a9",
       "sha256_prev": "3ba6310a7c411e6e2fa8624d6e70c0212f79664ac17bebcf7394b0bc7b6f6421",
-      "size": 589391,
+      "size": 589495,
       "size_prev": 585434
     },
     "kaitun_editions/kaitun_dungeon_obf.lua": {
-      "sha256": "ec3e14027243dbbf74e227d3a06f488b49532a47f450b3e5991ea3feef23bc9b",
+      "sha256": "df379b61c627b543bf18d9746aa20d52def9f0732366e5b9c03364be4e988534",
       "sha256_prev": "c704223b96bf4ef45a505bd381bdf18b3431ce4476626f8c9408d690a1051edb",
-      "size": 410055,
+      "size": 410126,
       "size_prev": 407276
     },
     "kaitun_editions/kaitun_fish_obf.lua": {
-      "sha256": "77ac191930af148c0e992a59a3c05bf2883301ecacfa868bb11c125d016d26ca",
+      "sha256": "345b04c07b535e12274427c1418b9ee2353e0e2eeb23222a0d3795bab8dd484a",
       "sha256_prev": "d4cbc4813f7ac7cf69fc30f9ac08a5e0ce710adc0c07abbdaefa7fa3167573a8",
-      "size": 329253,
+      "size": 329243,
       "size_prev": 324052
     },
     "kaitun_editions/kaitun_fruit_obf.lua": {
-      "sha256": "aa43e8996494ff5a5cf33a67a741f46292cf2104f20f1156fca5625ae3a93c66",
+      "sha256": "f0339031e382ab4c5a32124b2d0be08335684aa707c12be287fd7bc24192c66e",
       "sha256_prev": "bdb30c6c87208b276f47896195113a90041504c9ad4bc1c5516b73e7ee775618",
-      "size": 357720,
+      "size": 357877,
       "size_prev": 354638
     },
     "kaitun_editions/kaitun_level_obf.lua": {
-      "sha256": "f2cdd1e49103db60be33d0aaf182602fc0e05d484f044277ca8f4dc09fb9a74a",
+      "sha256": "5824bd41117352d44bf2b1fd65801a80d496134a8d3454397deecd0f9945ca25",
       "sha256_prev": "498eb2fe5624641776d886a963d89a653665d0ce05315c5a0514c4c5c6f60a48",
-      "size": 703987,
+      "size": 703626,
       "size_prev": 699738
     },
     "kaitun_editions/kaitun_leviathan_obf.lua": {
-      "sha256": "ba3b7dee079b140ac5c67b1f09c6ba5647c38974b45a0eb1d8db076f7cf50883",
+      "sha256": "756e1e54912b7190f74b1460a02ae5511994ea51723bda29c23bcfe5119a0bdf",
       "sha256_prev": "b9294e51c5b144073567aeae491a1757431d607752b9dbfaa18ded68814e0d63",
-      "size": 415723,
+      "size": 415565,
       "size_prev": 412511
     },
     "kaitun_editions/kaitun_mastery_obf.lua": {
-      "sha256": "934d10a15f43da0ce9f74fcd141f021449a949ea2841c08965874eb751dcaee5",
+      "sha256": "8c8d366e4c88705e0c3550a0e53b827652c539ddb54286f54e4531d27d30be1c",
       "sha256_prev": "67b89f4f7abe656ddf62243ecaad44918f942b1e6551d98fa4b3941763de967f",
-      "size": 391519,
+      "size": 391546,
       "size_prev": 388978
     },
     "kaitun_editions/kaitun_raid_obf.lua": {
-      "sha256": "a7fd4a447fabb2835c816b4efb232a91035391f875ab033b787ee9e740edb692",
+      "sha256": "91dca9f91af731623f1a0dc9b83ac0bf58fc1cf0ebd89ec04280746fd16c9ec6",
       "sha256_prev": "94fc0c85133a0768fdf620c846b080c6f03763cd12361812d9175eba57d610cc",
-      "size": 340357,
+      "size": 340181,
       "size_prev": 337639
     },
     "kaitun_editions/kaitun_sea_obf.lua": {
-      "sha256": "e48864dc169ae727d6c25d0e8151ef092b54b6ba8bfd8e4f0f33e73c4c348dd1",
+      "sha256": "c96fa55655c033c6813d5ddda0ff23ddb674d0595a4b19f2c7351063cf215476",
       "sha256_prev": "7b43ab5e50bd23a68411e7644a61c2e3645baf768735675bc99ad8eb1526fdfd",
-      "size": 385631,
+      "size": 385867,
       "size_prev": 382637
     },
     "kaitun_editions/kaitun_v4_obf.lua": {
-      "sha256": "1e14496b0084e1fa4d34c7fdfb72b1763bf4802c4cc7d2b4eada2cd3ada4aa58",
+      "sha256": "f20d1441e9c218830825e08643c0e00e8128e37f657cba75fc9571a760f91882",
       "sha256_prev": "d201ca9aad02a20f0acf8af0a7b460bd9d2d58cdba776f9e708a3f797324e708",
-      "size": 576986,
+      "size": 576991,
       "size_prev": 572900
     },
     "kaitun_obf.lua": {
@@ -133,9 +133,9 @@
       "size": 56944
     },
     "kaitun_standalone_obf.lua": {
-      "sha256": "502321e53005b13c23d02cf99d30e5154cc8205b5d3ecc1cdb63e2b29a195773",
+      "sha256": "927c27abf361bad74505dee5b3ed67bc2076dc2ba6749cccf9f5322d7824c3e4",
       "sha256_prev": "dc97ecc005defac3c6f84eecda04ba8184434a9721b900e37bd35c98afb024b7",
-      "size": 830169,
+      "size": 829757,
       "size_prev": 822114
     },
     "king_legacy_kaitun_obf.lua": {
@@ -173,7 +173,7 @@
       "size": 23930
     }
   },
-  "generated": "2026-12-12T12:01:15Z",
+  "generated": "2026-12-12T12:14:47Z",
   "mirrors": [
     {
       "base": "https://raw.githubusercontent.com/gojosatoru0184847-collab/Hoanglam/main/",
